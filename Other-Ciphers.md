@@ -17,5 +17,5 @@ There are a lot go implemented ciphers out there. Some/Most of them are listed h
 - [RC6](https://github.com/dgryski/go-rc6) [-> doc](http://godoc.org/github.com/dgryski/go-rc6)
 - [RC5](https://github.com/dgryski/go-rc5) [-> doc](http://godoc.org/github.com/dgryski/go-rc5)
 - [IDEA](https://github.com/dgryski/go-idea) [-> doc](http://godoc.org/github.com/dgryski/go-idea)
-- [spritz](https://github.com/dgryski/go-spritz) (an experimental cipher)
+- [spritz](https://github.com/dgryski/go-spritz) [-> doc](http://godoc.org/github.com/dgryski/go-spritz) (an experimental cipher)
 
