@@ -8,7 +8,7 @@ There are a lot go implemented ciphers out there. Some/Most of them are listed h
 - [CLEFIA](https://github.com/dgryski/go-clefia) [-> doc](http://godoc.org/github.com/dgryski/go-clefia)
 
 ### GPL (v2 or later)
-- ~~[camellia](https://github.com/dgryski/go-camellia) [-> doc](http://godoc.org/github.com/dgryski/go-camellia)~~
+- ~~[camellia](https://github.com/dgryski/go-camellia) [-> doc](http://godoc.org/github.com/dgryski/go-camellia)~~*
 
 ### No License (or license unknown)
 - [TWINE](https://github.com/dgryski/go-twine) [-> doc](http://godoc.org/github.com/dgryski/go-twine)
@@ -21,4 +21,4 @@ There are a lot go implemented ciphers out there. Some/Most of them are listed h
 
 ***
 
-* The goencrypt library implements several ciphers itself, that are listed here
+* The goencrypt library implements some/several ciphers itself, that are listed here
