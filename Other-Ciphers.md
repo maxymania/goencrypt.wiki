@@ -19,3 +19,6 @@ There are a lot go implemented ciphers out there. Some/Most of them are listed h
 - [IDEA](https://github.com/dgryski/go-idea) [-> doc](http://godoc.org/github.com/dgryski/go-idea)
 - [spritz](https://github.com/dgryski/go-spritz) [-> doc](http://godoc.org/github.com/dgryski/go-spritz) (an experimental cipher)
 
+***
+
+* The goencrypt library implements several ciphers itself, that are listed here
