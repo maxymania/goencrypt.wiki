@@ -21,4 +21,4 @@ There are a lot go implemented ciphers out there. Some/Most of them are listed h
 
 ***
 
-* The goencrypt library implements some/several ciphers itself, that are listed here
+. * The goencrypt library implements some/several ciphers itself, that are listed here
